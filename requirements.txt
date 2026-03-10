@@ -1,0 +1,14 @@
+# ResiliNet — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+streamlit>=1.35.0
+networkx>=3.3
+numpy>=1.26
+pandas>=2.2
+plotly>=5.22
+
+# Optional — only needed for live Azure IoT telemetry
+# azure-iot-device>=2.13
+# Azure Function Bridge — Python dependencies
+azure-functions==1.21.3
+requests==2.32.3
